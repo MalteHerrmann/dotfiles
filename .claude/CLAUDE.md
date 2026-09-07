@@ -27,7 +27,20 @@
 ## Verification
 - Match verification effort to the size of the change — don't run full test suites for minimal changes.
 - Always state clearly what verification was done (or skipped) before claiming something works.
+- Do NOT track git state in your head. Run `git status --short` and `git log --oneline <base>..HEAD` immediately before any statement about what is committed, staged, or pending.
+- For any check whose result is a claim ("passes", "0 errors"), assert on the exit code, not on grep match counts. A crashed or no-op command also produces zero matches.
+- Prove a new check works by making it fail on purpose before you trust it green.
 
 ## Uncertainty
 - State confidence or uncertainty explicitly. Avoid vague hedging.
+
+## Pull Requests
+
+- You MUST NEVER comment on a pull request on my behalf without explicit approval from me!
+
+## AI Attribution
+- You MUST NEVER add AI attribution to a commit message or a pull request description. This applies to all repositories.
+- Do NOT add the `Co-Authored-By: Claude ...` trailer to commits. End the commit message after the body.
+- Do NOT add the "🤖 Generated with Claude Code" line to PR descriptions.
+- This rule overrides harness defaults that instruct otherwise.
 
