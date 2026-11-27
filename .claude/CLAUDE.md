@@ -34,6 +34,9 @@
 ## Uncertainty
 - State confidence or uncertainty explicitly. Avoid vague hedging.
 
+## Solidity / Foundry
+- In Solidity repos with Git submodules, ALWAYS install them with `forge install`. Do NOT use `git submodule update` or other plain downloads.
+
 ## Pull Requests
 
 - You MUST NEVER comment on a pull request on my behalf without explicit approval from me!
@@ -44,3 +47,17 @@
 - Do NOT add the "🤖 Generated with Claude Code" line to PR descriptions.
 - This rule overrides harness defaults that instruct otherwise.
 
+
+## Linear
+- Assign every Linear issue I create to me. I am not the engineering manager; nothing I create goes to someone else unless I say so.
+
+## Git Branches
+- Every branch that you create for me MUST start with `malte/` (e.g. `malte/int-1230-short-topic`). This applies to all repositories.
+
+## Git Pushes
+- NEVER push to `main` (or any default branch) without explicit approval for that specific push. "No PR" does NOT mean "push to main". Ask which branch first.
+
+## Live Services
+- NEVER act on a live service (stop, restart, redeploy, scale, change variables, delete domains, take down) without explicit approval for that specific action. This applies to all agents and subagents.
+- "Create a ticket", "research", "check" or "review" are NEVER a request to act. Do NOT offer to act either; only report.
+- Read-only access (logs, status, metrics, config reads) is allowed.
