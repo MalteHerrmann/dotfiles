@@ -1,3 +1,6 @@
 # Prompts & Conversations
 prompts/
 conversations/
+
+# Backups
+settings_backup.json
