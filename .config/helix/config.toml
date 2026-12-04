@@ -1,8 +1,0 @@
-theme = "default_transparent"
-
-[editor]
-line-number = "relative"
-
-[editor.file-picker]
-hidden = false
-

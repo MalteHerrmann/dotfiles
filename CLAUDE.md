@@ -65,9 +65,9 @@ The repository configures zsh with several productivity enhancements:
 
 ### Application Configurations
 The `.config/` directory contains configurations for:
-- **Editors**: nvim, helix, zed
-- **Terminal**: alacritty, kitty, tmux, zellij
-- **Window Management**: yabai, skhd, aerospace
+- **Editors**: nvim, zed
+- **Terminal**: tmux, zellij
+- **Window Management**: aerospace
 - **Development**: git, github-copilot
 - **Shell**: oh-my-posh themes
 
@@ -83,7 +83,7 @@ Configurations automatically adapt based on hostname.
 ### Managed via Nix-Darwin
 Core development tools are managed through Nix-Darwin:
 - **Languages**: Go, Python, Node.js
-- **Editors**: Neovim, Helix, Zed
+- **Editors**: Neovim, Zed
 - **CLI Tools**: bat, eza, fzf, ripgrep, gh, jq
 - **Development**: tmux, stow, uv (Python package manager)
 
