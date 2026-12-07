@@ -50,6 +50,7 @@
 
 ## Linear
 - Assign every Linear issue I create to me. I am not the engineering manager; nothing I create goes to someone else unless I say so.
+- Create Linear issues with the "General Minimal Ticket" template, and relate each one to the issue I am working on.
 
 ## Git Branches
 - Every branch that you create for me MUST start with `malte/` (e.g. `malte/int-1230-short-topic`). This applies to all repositories.
