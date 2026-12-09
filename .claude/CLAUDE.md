@@ -54,6 +54,7 @@
 
 ## Git Branches
 - Every branch that you create for me MUST start with `malte/` (e.g. `malte/int-1230-short-topic`). This applies to all repositories.
+- If the current branch starts with `t3/` (made by the harness), rename it with `git branch -m malte/<rest>` before the first push. NEVER push a `t3/` branch.
 
 ## Git Pushes
 - NEVER push to `main` (or any default branch) without explicit approval for that specific push. "No PR" does NOT mean "push to main". Ask which branch first.
