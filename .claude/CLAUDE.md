@@ -34,6 +34,9 @@
 ## Uncertainty
 - State confidence or uncertainty explicitly. Avoid vague hedging.
 
+## Shell
+- The shell is zsh. Quote each `*` pattern, and do not use bash-only syntax.
+
 ## Solidity / Foundry
 - In Solidity repos with Git submodules, ALWAYS install them with `forge install`. Do NOT use `git submodule update` or other plain downloads.
 
