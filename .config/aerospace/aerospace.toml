@@ -80,6 +80,10 @@ if.app-name-regex-substring = 'ghostty'
 run = ['move-node-to-workspace 4']
 
 [[on-window-detected]]
+if.app-id = 'com.superlogical.rex'
+run = ['move-node-to-workspace 4']
+
+[[on-window-detected]]
 if.app-name-regex-substring = "claude"
 run = ['move-node-to-workspace 5']
 
