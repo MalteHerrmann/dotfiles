@@ -47,7 +47,7 @@ vim.lsp.enable({
 	"gopls",
 	"rust-analyzer",
 	-- "solidity_language_server",
-	"solidity_ls_nomicfoundation",
+	"forge_lsp",
 	"ts_ls",
 	"tsgo",
 })
